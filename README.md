@@ -1,0 +1,1 @@
+# regional-profitability-synthetic-data-8-Kyrgyz-regions-plus-Almaty-and-Shymkent-
